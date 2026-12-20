@@ -2,7 +2,11 @@
 
 *The bell above the market has no voice. Something under the sea still answers.*
 
-A first-person dark fantasy RPG for **Windows x64**. Descend alone or with up to four friends through the Inverted Sea, the Kiln Below, the White Meridian, the Weeping Orchard and the Chainbound Cities. Thirteen expeditions cross twenty-three floors. The things you bring home change Vesper.
+Step through an empty bell frame into a ruined city with an ocean for a sky. **Vesper Below** is a first-person dark fantasy action RPG for **Windows x64**. Play solo offline or host a **co-op expedition for up to five players**.
+
+Deep in the Weeping Orchard, one lantern has to light the way for the whole party. A rattle of chain is your warning to get behind a pillar. If a hunter hooks a friend, you can cut the line before they’re dragged away. A well-timed pistol shot can even parry a blow meant for a companion.
+
+Explore five lost civilizations across **13 expeditions and 23 floors**, from the drowned streets of the Inverted Sea to the suspended bridges of the Chainbound Cities. Routes and encounters change on return visits. Bring home a guardian’s trophy or a forgotten design and watch Vesper change with you.
 
 **[Download the latest Windows build](https://github.com/kristian58v/VesperBelow-Releases/releases/latest)** · [All releases](https://github.com/kristian58v/VesperBelow-Releases/releases)
 

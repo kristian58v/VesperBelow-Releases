@@ -2,7 +2,7 @@
 
 *The bell above the market has no voice. Something under the sea still answers.*
 
-A first-person dark fantasy RPG for **Windows x64**. Descend alone or with up to three friends through the Inverted Sea, the Kiln Below and the White Meridian. Nine expeditions cross fifteen floors. The things you bring home change Vesper.
+A first-person dark fantasy RPG for **Windows x64**. Descend alone or with up to four friends through the Inverted Sea, the Kiln Below, the White Meridian, the Weeping Orchard and the Chainbound Cities. Thirteen expeditions cross twenty-three floors. The things you bring home change Vesper.
 
 **[Download the latest Windows build](https://github.com/kristian58v/VesperBelow-Releases/releases/latest)** · [All releases](https://github.com/kristian58v/VesperBelow-Releases/releases)
 
@@ -16,7 +16,7 @@ The game supports keyboard and mouse or a controller. The included `README.txt` 
 
 ## Bring a friend
 
-Use the same build on every PC. On a shared LAN or virtual LAN, one player chooses **Host expedition** and opens the lobby. Other players choose **Join a friend** and enter the host’s LAN or VPN address. The default port is UDP 24687. Once everyone is ready, the host begins the expedition.
+Use the same build on every PC. On a shared LAN or virtual LAN, one player chooses **Host expedition** and opens the lobby. Other players choose **Join a friend** and enter the host’s LAN or VPN address. The default port is UDP 24687. Once everyone is ready, the host begins the expedition. The five-player limit includes the host. Proximity voice uses voice activation by default. Choose **Off** or **Push to talk** in settings before hosting or joining if you prefer.
 
 ## Updating
 
